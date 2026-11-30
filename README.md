@@ -1604,6 +1604,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   - https://regex.cool
 * [awesome-regression-testing](https://github.com/mojoaxel/awesome-regression-testing) – Visual regression testing
 * [awesome-relay](https://github.com/expede/awesome-relay) – [Relay](https://relay.dev/) JavaScript framework for React and GraphQL
+* [awesome-release-management](https://github.com/miguelsalva/awesome-release-management) – Tools, practices, and resources for planning, versioning, and shipping software releases.
 * [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) – [reMarkable](https://remarkable.com/) e-ink tablet.
 * [awesome-remote-companies](https://github.com/fireball787b/awesome-remote-companies) – Remote companies with values and work-life balance culture.
 * [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) – Remote companies and other resources.
