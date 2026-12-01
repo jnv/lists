@@ -289,6 +289,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   - http://starandtina.github.io/Essential-JavaScript-Links/
 * [every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) – (Mostly) technical things every software developer should know.
 * [Facets](https://github.com/O-I/Facets) – One-liners in Ruby
+* [finder](https://github.com/the-king-313/finder) – Arabic-first directory of free open-source tools across 10 categories.
 * [fks](https://github.com/JacksonTian/fks) _In Chinese_ – Frontend Knowledge Structure.
 * [flat-file-cms](https://github.com/ahadb/flat-file-cms) – Stictly flat-file cms systems.
 * [fmhy/edit](https://github.com/fmhy/edit) – The largest collection of free stuff on the internet.
