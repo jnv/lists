@@ -1922,6 +1922,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [prompts.chat](https://github.com/f/prompts.chat) – [ChatGPT](https://chat.openai.com/) prompt examples.
 * [sqa-wiki](https://github.com/ligurio/sqa-wiki) – Free software testing books.
 * [wechat-miniapp-radar](https://github.com/justjavac/wechat-miniapp-radar) _In Chinese_ – WeChat mini-programs development
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families via REST API and MCP.
 
 
 ## Lists of lists
