@@ -566,6 +566,8 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [ui-styleguides](https://github.com/kevinwuhoo/ui-styleguides)
 * [universities-on-github](https://github.com/filler/universities-on-github) – Universities which have a public organization on GitHub.
 * [upcoming-conferences](https://github.com/robbestad/upcoming-conferences) – Upcoming web developer conferences.
+* [us-fintech-apis](https://github.com/arpandesai/us-fintech-apis) – US fintech APIs by category (bank data, payments, cards, identity, credit, payroll, brokerage), with docs, sandbox access and alternatives.
+  - https://arpandesai.github.io/us-fintech-apis/
 * [vertx-awesome](https://github.com/vert-x3/vertx-awesome) – [Vert.x](http://vertx.io/) toolkit
 * [vim-galore](https://github.com/mhinz/vim-galore)
 * [visual-programming-codex](https://github.com/ivyreese/visual-programming-codex) – Resources and references for the past and future of visual programming.
