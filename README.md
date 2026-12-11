@@ -24,6 +24,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [aksh](https://github.com/svaksha/aksh) – Bibliography of STEM (Science, Technology, Engineering & Mathematics) resources and grey literature.
 * [amas](https://github.com/sindresorhus/amas) – Awesome & Marvelous Amas (Ask Me Anything) on GitHub
 * [Annual-Reading-List](https://github.com/davidskeck/Annual-Reading-List) – Things to read every year.
+* [awesome-ai-workouts](https://github.com/pastelift/awesome-ai-workouts) – Copy-paste prompts for generating workout plans with ChatGPT, Claude, or Gemini, plus ready-made sample programs.
 * [awesome-animal-care](https://github.com/omkar-foss/awesome-animal-care) – Caring for dogs, cats, fishes, horses, parrots, and others.
 * [awesome-astrophotography](https://github.com/lunohodov/awesome-astrophotography) – Photography of astronomical objects, celestial events, or areas of the night sky.
 * [awesomebandnames](https://github.com/jnv/awesomebandnames) – Band names available to use for music projects.
