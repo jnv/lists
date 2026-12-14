@@ -913,6 +913,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   - https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/
 * [awesome-cyclejs](https://github.com/cyclejs-community/awesome-cyclejs) – Cycle.js framework
 * [awesome-cytodata](https://github.com/cytodata/awesome-cytodata) – Image-based profiling resources for computational biology.
+* [awesome-czech-slovak](https://github.com/open-lists/awesome-czech-slovak) – Software, websites and online services made in Czechia and Slovakia.
 * [awesome-d](https://github.com/dlang-community/awesome-d) – D programming language.
 * [awesome-d3](https://github.com/wbkd/awesome-d3) – [D3js](http://d3js.org/) libraries, plugins and utilities.
 * [awesome-dart](https://github.com/yissachar/awesome-dart) – Resources for the Dart programming language.
