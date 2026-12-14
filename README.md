@@ -642,6 +642,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-ai-hardware](https://github.com/ai-hpc/awesome-ai-hardware) – AI accelerators, edge devices, compilers, runtimes, and benchmarks.
 * [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) – Solving problems in finance with machine learning.
 * [awesome-ai-search-readiness](https://github.com/VictorOsondu/awesome-ai-search-readiness) – Tools and resources for making websites discoverable in AI search results.
+* [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) – Indie-built AI startups, focused on bootstrapped, pre-seed, and angel-funded teams.
 * [awesome-ai-tokenomics](https://github.com/QuesmaOrg/awesome-ai-tokenomics) – Measuring, monitoring, and optimizing token spend in LLM and AI agent workflows.
 * [awesome-ai-tools](https://github.com/aliammari1/awesome-ai-tools) – AI applications, developer tools, and APIs.
 * [Awesome-AITools](https://github.com/ikaijua/Awesome-AITools) _In English and Chinese_ – AI tools, agents, models, and utilities.
