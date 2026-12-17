@@ -1485,7 +1485,8 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-phalcon](https://github.com/phalcon/awesome-phalcon) – [Phalcon](https://phalconphp.com/en/) PHP framework libraries and resources.
 * [awesome-pharo](https://github.com/pharo-open-documentation/awesome-pharo) – [Pharo](https://pharo.org/) Smalltalk
 * [awesome-pharo-ml](https://github.com/pharo-ai/awesome-pharo-ml) – Machine learning, AI, data science in Pharo.
-* [awesome-php](https://github.com/ziadoz/awesome-php) – Resources for the PHP programming language.
+* [awesome-php](https://github.com/ziadoz/awesome-php) by @ziadoz – Resources for the PHP programming language.
+* [awesome-php](https://github.com/open-lists/awesome-php) by @open-lists – PHP frameworks, libraries and tools, with the [Nette](https://nette.org/) ecosystem covered in depth.
 * [awesome-PICO-8](https://github.com/pico-8/awesome-PICO-8) – [PICO-8](https://www.lexaloffle.com/pico-8.php) fantasy console for making, sharing and playing tiny games
   - https://pico-8.github.io/awesome-PICO-8/
 * [awesome-pinned-gists](https://github.com/matchai/awesome-pinned-gists) – Dynamic pinned gists for GitHub.
