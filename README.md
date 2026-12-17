@@ -1519,6 +1519,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-privacy](https://github.com/lissy93/awesome-privacy) by @lissy93 – Privacy & security-focused software and services.
   - https://awesome-privacy.xyz
 * [awesome-privacy](https://github.com/pluja/awesome-privacy) by @pluja – Services and alternatives that respect your privacy because PRIVACY MATTERS.
+* [awesome-privacy-analytics](https://github.com/open-lists/awesome-privacy-analytics) – Web and product analytics that work without cookies or run on your own server.
 * [awesome-product-design](https://github.com/ttt30ga/awesome-product-design) by @ttt30ga – Bookmarks, resources, articles for product designers.
 * [awesome-product-engineer](https://github.com/marcelkalveram/awesome-product-engineer) – Resources combining software development with product design and user engagement.
 * [awesome-product-hunt](https://github.com/fmerian/awesome-product-hunt) – Developer tools launched on Product Hunt.
