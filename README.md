@@ -1344,6 +1344,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-MATLAB](https://github.com/mikecroucher/awesome-MATLAB)
 * [awesome-matrix](https://github.com/jryans/awesome-matrix) by @jryans – [matrix.org](https://matrix.org/) ecosystem.
 * [awesome-matrix](https://github.com/rodolpheh/awesome-matrix) by @rodolpheh – [matrix.org](https://matrix.org/) ecosystem.
+* [awesome-mcp-servers](https://github.com/open-lists/awesome-mcp-servers) – Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers, grouped by what they give an AI client access to.
 * [awesome-mdbootstrap](https://github.com/mdbootstrap/awesome-mdbootstrap) – [MDBootstrap](https://mdbootstrap.com/) templates, layouts, components, and widgets for building websites.
 * [awesome-mechanical-keyboard](https://github.com/Keycapsss/awesome-mechanical-keyboard)
   - https://keebfol.io
