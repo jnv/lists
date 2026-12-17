@@ -966,6 +966,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-devrel](https://github.com/devrelcollective/awesome-devrel) – Developer Relations
 * [awesome-devsecops](https://github.com/jakob-pennington/awesome-devsecops) – Integration of security practices into [DevOps](https://en.wikipedia.org/wiki/DevOps).
 * [awesome-devtools](https://github.com/moimikey/awesome-devtools) – In-browser bookmarklets, tools, and resources for front-end devs.
+* [awesome-dev-tools](https://github.com/open-lists/awesome-dev-tools) – Developer tools that work across languages: command line, Git, API clients, databases, containers and linters.
 * [awesome-digital-humanities](https://github.com/dh-tech/awesome-digital-humanities) – Software for humanities scholars using quantitative or computational methods.
   - https://dh-tech.github.io/awesome-digital-humanities/
 * [awesome-digital-nomads](https://github.com/cbovis/awesome-digital-nomads) by @cbovis
