@@ -1300,6 +1300,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-llm-json](https://github.com/imaurer/awesome-llm-json) – Large Language Models (LLM) for building products you can "own" or to perform reproducible research.
 * [awesome-llm-token-optimization](https://github.com/pleasedodisturb/awesome-llm-token-optimization) – Tools, papers, and techniques for reducing LLM token costs and improving inference efficiency.
 * [awesome-lnurl](https://github.com/lnurl/awesome-lnurl) – [LNURL](https://github.com/lnurl/luds) (Lightning Network protocols)
+* [awesome-local-dev](https://github.com/open-lists/awesome-local-dev) – Local web development environments, MAMP and XAMPP alternatives, local HTTPS, mail catching and tunnels.
 * [awesome-logging](https://github.com/roundrobin/awesome-logging) – Logging libraries, tools, and software diagnostics.
 * [awesome-loginless](https://github.com/fiatjaf/awesome-loginless) – Internet services that don't require logins or registrations.
 * [awesome-logseq](https://github.com/logseq/awesome-logseq) – [Logseq](https://logseq.com/) personal knowledge management.
