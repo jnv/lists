@@ -102,6 +102,8 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [global-reports](https://github.com/andressoop/global-reports) – Major global reports published by international organisations
 * [guitarspecs](https://github.com/gitfrage/guitarspecs) – Electric guitar's parts specs
   - https://gitfrage.github.io/guitarspecs/
+* [healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) _In multiple languages_ – Evidence-based medical reference, WHO Asia-Pacific clinical calculators, and agent skills.
+  - https://healthvietnam.com/
 * [isaacs/reading-list](https://github.com/isaacs/reading-list) – [isaac](https://github.com/isaacs)'s reading list.
 * [lawrence-veggie](https://github.com/codysoyland/lawrence-veggie) – Vegetarian/vegan restaurants in Lawrence, KS.
 * [lawyersongithub](https://github.com/dpp/lawyersongithub) – A club full of lawyers who also have GitHub accounts.
