@@ -270,6 +270,8 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [dive-into-machine-learning](https://github.com/dive-into-machine-learning/dive-into-machine-learning) – Dive into Machine Learning with Python Jupyter notebook and scikit-learn
 * [django-must-watch](https://gitlab.com/rosarior/django-must-watch) – Must-watch videos about Django web framework + Python.
 * [DL4NLP](https://github.com/andrewt3000/DL4NLP) – Deep Learning for Natural Language Processing resources.
+* [dles](https://github.com/trizoza/dles) – Free word lists, phrases, images, sounds and 3D assets for making daily web games plus the largest open-source collection of daily games.
+  - https://assets.dles.gg
 * [dumb-password-rules](https://github.com/duffn/dumb-password-rules) – Shaming sites with dumb password rules.
 * [easy-application](https://github.com/j-delaney/easy-application) – Software engineering companies that are easy to apply to.
 * [edge-ai](https://github.com/crespum/edge-ai) – Embedded / Edge AI
