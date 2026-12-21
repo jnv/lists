@@ -1870,6 +1870,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
   - https://awesomewebmonetization.netlify.app
 * [awesome-web-performance-budget](https://github.com/pajaydev/awesome-web-performance-budget)
 * [awesome-web-scraping](https://github.com/lorien/awesome-web-scraping) – tools and programming libraries related to web scraping and data processing
+* [awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) – Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web
 * [awesome-web-security](https://github.com/qazbnm456/awesome-web-security)
   - https://awesomelists.top/#/repos/qazbnm456/awesome-web-security
 * [awesome-webassembly](https://github.com/isamorph/awesome-webassembly)
