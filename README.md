@@ -189,6 +189,8 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [beautiful-docs](https://github.com/matheusfelipeog/beautiful-docs) – Pointers to useful, well-written, and otherwise beautiful documentation.
 * [BEM-resources](https://github.com/sturobson/BEM-resources) – CSS naming conventions and architecture with the BEM methodology.
 * [Best-App](https://github.com/hzlzh/Best-App) _In Chinese_ – Recommendations for best desktop and mobile apps.
+* [best-mcp-servers](https://github.com/Partridge12/best-mcp-servers) – Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients.
+  - https://bestmcpservers.ai
 * [best-of-awesomeness-and-usefulness-for-webdev](https://github.com/Pestov/best-of-awesomeness-and-usefulness-for-webdev) – Digest of the most useful tools and resources for the last year.
   - [Russian version](https://github.com/Pestov/best-of-awesomeness-and-usefulness-for-webdev/tree/master/ru)
 * [best-practices-checklist](https://github.com/palash25/best-practices-checklist) – Language-specific resources to look up the best practices followed by that particular language's community.
