@@ -1425,6 +1425,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-odoo](https://github.com/odoo-ru/awesome-odoo) – [Odoo](https://odoo.com) open-source ERP
 * [awesome-offline](https://github.com/yangwao/awesome-offline) – Offline-first, progressive web applications (PWA).
 * [awesome-offline-rl](https://github.com/hanjuku-kaso/awesome-offline-rl) – Algorithms for offline reinforcement learning.
+* [awesome-ojs](https://github.com/arsaylik/awesome-ojs) – [Open Journal Systems](https://pkp.sfu.ca/software/ojs/) (OJS), open-source publishing system for scholarly journals.
 * [awesome-okr](https://github.com/domenicosolazzo/awesome-okr) – Objective - Key Results, the best practice of setting and communicating company, team and employee objectives and measuring their progress based on achieved results
 * [awesome-omarchy](https://github.com/aorumbayev/awesome-omarchy) – Opinionated Arch Linux and Hyprland desktop environment.
   - https://awesome-omarchy.com/
