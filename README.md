@@ -1437,6 +1437,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-open-science](https://github.com/silky/awesome-open-science)
 * [awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) – Video games with source code available on GitHub.
 * [awesome-open-source-licensing](https://github.com/CodeScoring/awesome-open-source-licensing) – Open-source licensing tools, articles, courses, and compliance resources.
+* [awesome-open-source-museum](https://github.com/smartcompanion-app/awesome-open-source-museum) – Open source software and open data for museums: collection management, exhibitions, and visitor engagement.
 * [awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) – Companies that offer their services for free to Open Source projects
 * [awesome-openbudget](https://github.com/infoculture/awesome-openbudget) _In Russian_ – Open Budget government spending visualization.
 * [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) – Community-built OpenClaw skills organized by category.
