@@ -1803,6 +1803,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-translations](https://github.com/mbiesiad/awesome-translations)
   - https://mbiesiad.github.io/awesome-translations/
 * [awesome-tunneling](https://github.com/anderspitman/awesome-tunneling) – [Ngrok](https://ngrok.com/) alternatives and other ngrok-like tunneling software and services. Focus on self-hosting.
+* [awesome-turkish-speech-models](https://github.com/ali0zdas/awesome-turkish-speech-models) – Open-weight text-to-speech (TTS) and speech-to-text (STT / ASR) models for Turkish.
 * [awesome-twilio](https://github.com/Twilio-org/awesome-twilio)
 * [awesome-twitter-tools](https://github.com/hridaydutta123/awesome-twitter-tools) – Twitter research: tools, libraries, papers, browser extensions, datasets, and public lists.
 * [AwesomeTwitterAccounts](https://github.com/yask123/AwesomeTwitterAccounts) – Twitter accounts, organised by programming communities.
