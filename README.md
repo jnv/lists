@@ -149,6 +149,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [admesh-projects](https://github.com/admesh/admesh-projects) – Projects using [ADMesh](https://github.com/admesh/admesh) (a triangulated solid meshes processor).
 * [ai-collection](https://github.com/ai-collection/ai-collection) – Generative AI applications and tools.
 * [AI-reading-list](https://github.com/m0nologuer/AI-reading-list) – Papers about Artificial Intelligence.
+* [ai-tools-for-creators](https://github.com/conorbronsdon/ai-tools-for-creators) – Agent skills, MCP servers and apps for content creators.
 * [alexandria](https://github.com/alxgcrz/alexandria) _In English and Spanish_ – Various resources by [@alxgcrz](https://github.com/alxgcrz)
 * [algovis](https://github.com/enjalot/algovis) – Algorithm Visualization.
 * [alternative-front-ends](https://github.com/mendel5/alternative-front-ends) – Alternative open source front-ends for popular internet platforms (e.g. YouTube, Twitter, etc.).
