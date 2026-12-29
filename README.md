@@ -1777,6 +1777,7 @@ List of useful, silly and [awesome](#awesome-) lists curated on GitHub. Contribu
 * [awesome-technical-writing](https://github.com/BolajiAyodeji/awesome-technical-writing)
 * [awesome-telegram](https://github.com/ebertti/awesome-telegram)
 * [awesome-telegram-bots](https://github.com/erkcet/awesome-telegram-bots)
+* [awesome-telegram-channels](https://github.com/ardour11121231/awesome-telegram-channels) – Curated directory of 246 clean Chinese Telegram channels across 16 topics, updated daily.
 * [awesome-template-literal-types](https://github.com/ghoullier/awesome-template-literal-types) – TypeScript template literal types.
 * [awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow) – [TensorFlow](https://www.tensorflow.org/)
 * [awesome-tensorflow-js](https://github.com/aaronhma/awesome-tensorflow-js) – [TensorFlow.js](https://www.tensorflow.org/js/), a JavaScript library for training and deploying machine learning models.
